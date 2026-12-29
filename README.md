@@ -418,9 +418,9 @@ For support and questions:
 
 - Create an issue in the repository
 - Check existing documentation files:
-  - `APPLE_DEPLOYMENT.md` - iOS deployment guide
-  - `FCM_MIGRATION_GUIDE.md` - Push notification setup
-  - `NEWS_SETUP.md` - News integration guide
-  - `SOCIAL_AUTH_SETUP.md` - Social authentication setup
+  - `docs/APPLE_DEPLOYMENT.md` - iOS deployment guide
+  - `docs/FCM_MIGRATION_GUIDE.md` - Push notification setup
+  - `docs/NEWS_SETUP.md` - News integration guide
+  - `docs/SOCIAL_AUTH_SETUP.md` - Social authentication setup
 
 Project Link: [https://github.com/danielcyudoncy/task](https://github.com/danielcyudoncy/task)
